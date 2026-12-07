@@ -4,7 +4,7 @@ title: ""
 
 <br>
 
-<center><img src="images/avatarinred.png" width="28%"/></center>
+<center><img src="images/avatarinred.png" width="27%"/></center>
 
 <br>
 
@@ -16,39 +16,17 @@ title: ""
 
 <!-- <br> -->
 
-I am an Assistant Professor at the Department of [Industrial Engineering](https://www.uninorte.edu.co/web/ingenieria-industrial), [Universidad del Norte](https://www.uninorte.edu.co/), [Barranquilla](https://en.wikipedia.org/wiki/Barranquilla), [Colombia](https://en.wikipedia.org/wiki/Colombia), and <a href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001349639&lang=es" target="_blank"> Senior Researcher</a> of the [Ministry of Science, Technology and Innovation of Colombia](https://minciencias.gov.co/).
+I am an Assistant Professor in the Department of [Industrial Engineering](https://www.uninorte.edu.co/web/ingenieria-industrial) at [Universidad del Norte](https://www.uninorte.edu.co/) ([Barranquilla, Colombia](https://en.wikipedia.org/wiki/Barranquilla)) and a <a href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001349639&lang=es" target="_blank">Senior Researcher</a> recognized by the [Ministry of Science, Technology and Innovation of Colombia](https://minciencias.gov.co/).
 
-<!-- I am an Assistant Professor at the Department of [Industrial Engineering](https://www.uninorte.edu.co/web/ingenieria-industrial), [Universidad del Norte](https://www.uninorte.edu.co/), [Barranquilla](https://en.wikipedia.org/wiki/Barranquilla), [Colombia](https://en.wikipedia.org/wiki/Colombia), and <a href="https://www.dropbox.com/scl/fi/eh6dbyburkllg5txshtps/consulta-CvLAC.png?rlkey=oqvf7luolvcf3q3l53o5tfqut&st=gbdu3vyn&dl=0" target="_blank"> Senior Researcher</a> according to the [957](https://minciencias.gov.co/convocatorias/investigacion/convocatoria-nacional-actualizacion-y-transicion-para-el-reconocimiento) call of the Department of Science, Technology and Innovation of Colombia ([MinCIENCIAS](https://minciencias.gov.co/)). -->
+My work bridges applied analytics, machine learning, statistical and population genetics, and bioinformatics to understand complex human diseases and advance precision medicine.
 
-My research interests span applied analytics, bioinformatics, population genetics and Machine Learning. <!--, genetic epidemiology, predictive genomics, applied data analytics and Machine Learning. <!-- applied to Alzheimer's disease (AD), Breast and Prostate Cancer, Autoimmune Diseases (AID) and Attention Deficit Hyperactivity Disorder (ADHD). -->
+I earned my PhD from the [John Curtin School of Medical Research](https://jcsmr.anu.edu.au/) at the [Australian National University](https://www.anu.edu.au/) under the supervision of [Mauricio Arcos-Burgos](https://scholar.google.com/citations?user=MZlwFqgAAAAJ&hl=es&authuser=1). Prior to that, I conducted research in statistical genetics and bioinformatics within the [Medical Genetics Branch](https://www.genome.gov/about-nhgri/Division-of-Intramural-Research/Medical-Genetics-Branch) at the [National Human Genome Research Institute](https://www.genome.gov/) (Bethesda, MD, USA) under the supervision of [Max Muenke](https://www.genome.gov/player/wyo8AF_3nz8/PL1ay9ko4A8sk0o9O-YhseFHzbU2I2HQQp) and Mauricio Arcos-Burgos.
 
-I earned a PhD degree from the  [John Curtin School of Medical Research](https://jcsmr.anu.edu.au/) at the [Australian National University](https://www.anu.edu.au/) under the supervision of [Mauricio Arcos-Burgos](https://scholar.google.com/citations?user=MZlwFqgAAAAJ&hl=es&authuser=1). Before moving to Australia, I conducted research on statistical genetics and bioinformatics at the [National Human Genome Research Institute](https://www.genome.gov/) in Bethesda, MD, USA under the supervision of [Max Muenke](https://www.genome.gov/player/wyo8AF_3nz8/PL1ay9ko4A8sk0o9O-YhseFHzbU2I2HQQp) and Mauricio Arcos-Burgos, within the [Medical Genetics Branch](https://www.genome.gov/about-nhgri/Division-of-Intramural-Research/Medical-Genetics-Branch).
+From October 2022 to November 2026, I led the [Alzheimer's disease (AD) SGR study](https://www.uninorte.edu.co/web/hospital/proyecto-de-investigacion-en-alzheimer), focused on genetic factors associated with AD susceptibility, age of onset, and progression in the [Atlántico Department](https://en.wikipedia.org/wiki/Atl%C3%A1ntico_Department).
 
-<!--, genetic epidemiology, predictive genomics, applied data analytics and Machine Learning. <!-- applied to Alzheimer's disease (AD), Breast and Prostate Cancer, Autoimmune Diseases (AID) and Attention Deficit Hyperactivity Disorder (ADHD). -->
+Feel free to reach out via [email](mailto:jvelezv@uninorte.edu.co).
 
-<!-- I earned a PhD degree in Medical Sciences with emphasis in Genomics and Precision Medicine from the  [John Curtin School of Medical Research](https://jcsmr.anu.edu.au/) at the [Australian National University](https://www.anu.edu.au/) under the supervision of [Mauricio Arcos-Burgos](https://scholar.google.com/citations?user=MZlwFqgAAAAJ&hl=es&authuser=1). Before moving to Australia, I conducted research on statistical genetics and bioinformatics at the [National Human Genome Research Institute](https://www.genome.gov/) in Bethesda, MD, USA under the supervision of [Max Muenke](https://www.genome.gov/player/wyo8AF_3nz8/PL1ay9ko4A8sk0o9O-YhseFHzbU2I2HQQp) and Mauricio Arcos-Burgos, within the [Medical Genetics Branch](https://www.genome.gov/about-nhgri/Division-of-Intramural-Research/Medical-Genetics-Branch). -->
 
-<!--the [Medical Genetics Branch](https://www.genome.gov/about-nhgri/Division-of-Intramural-Research/Medical-Genetics-Branch), National Human Genome Research Institute ([NHGRI](https://www.genome.gov/)), National Institutes of Health, Bethesda, MD, under the supervision of [Max Muenke](https://www.linkedin.com/in/maximilian-max-muenke-138932198) and Mauricio Arcos-Burgos. -->
-
-<!-- earned a BSc in Industrial Engineering and a MSc in Statistics from the [National University of Colombia](https://unal.edu.co/en.html), [Medellin](https://en.wikipedia.org/wiki/Medell%C3%ADn). I also conducted research on statistical genetics and bioinformatics at the [Medical Genetics Branch](https://www.genome.gov/about-nhgri/Division-of-Intramural-Research/Medical-Genetics-Branch), National Human Genome Research Institute ([NHGRI](https://www.genome.gov/)), National Institutes of Health, Bethesda, MD, under the supervision of [Max Muenke](https://www.linkedin.com/in/maximilian-max-muenke-138932198) and Mauricio Arcos-Burgos. -->
-
-<!-- I have 18 years of experience in the development and/or application of statistical methods to analyse and represent data.  <!-- genetic, demographic, industrial and financial data. <!-- , I also have strong foundations and knowledge in engineering, genetics (i.e., statistical, population and quantitative genetics, and genetic epidemiology) and statistical computing. as well as an in-deep understanding of the computational, mathematical, and statistical theories and methodologies involved. -->
-
-<!-- in  engineering, statistical computing and genetics (i.e., statistical, population and quantitative genetics, genetic epidemiology and genomics), -->
-
-```{=html}
-<!-- Thanks to my background and expertise,  I have been a key member of multidisciplinary groups in academia, including teaching and research, in Colombia, USA and Australia. 
-
-<!-- Since 2020, I have been working on the identification of common functional genetic variants that modify the age of onset of Alzheimer's disease (AD) in individuals with sporadic AD, as well as variants that confer susceptibility to Attention Deficit Hyperactivity Disorder, Autoimmune diseases, and Huntington's disease in individuals from the Colombian Caribbean region. -->
-```
-
-From October 2022 to November 2026, I led the [Alzheimer's disease (AD) SGR study](https://www.uninorte.edu.co/web/hospital/proyecto-de-investigacion-en-alzheimer), a research initiative dedicated to uncovering the genetic factors influencing AD susceptibility, age of onset, and disease progression among individuals from the [Atlántico Department](https://en.wikipedia.org/wiki/Atl%C3%A1ntico_Department). -->
-
-<!--This work aims to contribute to precision medicine approaches tailored to Latin American populations. -->
-
-Please feel free to contact me by [email](mailto:jvelezv@uninorte.edu.co). 
-
-<!-- You can find my CV <a href="https://www.dropbox.com/scl/fi/bhybp7qa7ujgx78c7qoi4/CV_Velez_JI.pdf?rlkey=p2f6ikl7dqvbt3rqazbb2wpuw&dl=0" target="_blank">here</a>. -->
 
 ```{r echo=FALSE, message=FALSE}
 ## options

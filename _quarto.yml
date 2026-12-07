@@ -4,33 +4,24 @@ project:
 
 website:
   title: "Jorge I. Vélez"
-  #favicon: "fa-duotone fa-dna"
   navbar:
     right:
       - href: index.qmd
         text: "About"
       - href: students.qmd
-        text: ""
-     # - href: teaching.qmd
-    #    text: ""
-    #  - href: awards.qmd
-    #    text: ""
-    #  - href: media.qmd
-    #    text: ""        
+        text: "Students"
       - href: publications.qmd
-        text: ""
+        text: "Publications"
+      - href: awards.qmd
+        text: "Awards"
+
 format:
   html:
-    theme: spacelab # default cerulean cosmo cyborg darkly flatly 
-                   # journal litera lumen lux materia minty 
-                   # morph pulse quartz sandstone simplex sketchy
-                   # slate solar spacelab superhero united vapor yeti zephyr
+    theme:
+      light: spacelab
+      dark: darkly
     css: styles.css
     toc: false
-    toc-location: right
-    toc-title: " "  
     number-sections: false
     code-copy: true
-
-#editor: visual
 
