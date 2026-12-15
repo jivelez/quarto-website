@@ -39,22 +39,3 @@ year <- format(date,"%Y")
 day <- as.numeric(format(date,"%d"))
 ```
 
-<br><br><br><br>
-
-<center>
-
-<hr>
-
-<center>
-
-<p>
-
-Copyright© `r year` Jorge I. Vélez <br> Webpage made with <img src="images/quarto.png" width="100px"/> <br> Last updated: `r month` `r day`, `r year`. <br>
-
-</center>
-
-<hr>
-
-<!-- Copyright® 2024. <br> Webpage made with [Quarto](https://quarto.org/) by [Jorge I. Vélez](https://jorgeivanvelez.netlify.app/). -->
-
-<!-- <hr> -->

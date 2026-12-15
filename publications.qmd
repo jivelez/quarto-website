@@ -161,19 +161,19 @@ Full publication records and citation metrics are available via [Google Scholar]
 109. Domené, S., Roessler, E., El-Jaick, K. B., Snir, M., Brown, J. L., **Vélez, J. I.**, Bale, S., Lacbawan, F., Muenke, M., & Feldman, B. (2008). Mutations in the human *SIX3* gene in holoprosencephaly are loss-of-function. [*Human Molecular Genetics*](https://academic.oup.com/hmg/article/17/24/3919/557812), 17(24), pp. 3919–3928.
 110. Roessler, E., Ouspenskaia, M. V., Karkera, J. D., **Vélez, J. I.**, Kantipong, A., Lacbawan, F., Bowers, P., *et al.* (2008). Reduced *NODAL* signaling strength via mutation of several pathway members including *FOXH1* is linked to human heart defects and holoprosencephaly. [*American Journal of Human Genetics*](https://pubmed.ncbi.nlm.nih.gov/18538293/), 83(1), pp. 18–29.
 
-<br><br><br><br>
+<!-- <br><br><br><br> -->
 
-<center>
+<!-- <center> -->
 
-<hr>
+<!-- <hr> -->
 
-<center>
-  <p>Copyright© `r year` Jorge I. Vélez <br> Webpage made with <img src="images/quarto.png" width="100px"/> <br> 
- Last updated: `r month` `r day`, `r year`. <br> 
-</center>
+<!-- <center> -->
+<!--   <p>Copyright© `r year` Jorge I. Vélez <br> Webpage made with <img src="images/quarto.png" width="100px"/> <br>  -->
+<!--  Last updated: `r month` `r day`, `r year`. <br>  -->
+<!-- </center> -->
 
 
-<hr>
+<!-- <hr> -->
 
 <!-- Copyright® 2024. <br> Webpage made with [Quarto](https://quarto.org/) by [Jorge I. Vélez](https://jorgeivanvelez.netlify.app/). -->
 

@@ -3,8 +3,9 @@ project:
   output-dir: _site
 
 website:
-  title: "Jorge I. Vélez"
+  title: "Jorge I. Vélez, PhD"
   navbar:
+    pinned: true
     right:
       - href: index.qmd
         text: "About"
@@ -14,6 +15,11 @@ website:
         text: "Publications"
       - href: awards.qmd
         text: "Awards"
+  page-footer:
+    border: true
+    left: "Copyright © 2026 Jorge I. Vélez"
+    center: "Built with [Quarto](https://quarto.org/)"
+    right: "Last updated: December 14, 2026"
 
 format:
   html:
@@ -24,4 +30,4 @@ format:
     toc: false
     number-sections: false
     code-copy: true
-
+    smooth-scroll: true
